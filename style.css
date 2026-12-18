@@ -1,0 +1,104 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #f2f2f2;
+  font-family: system-ui, sans-serif;
+  line-height: 1.33;
+  margin: 0 auto;
+  max-width: 680px;
+  padding: 0 10px;
+  width: 100%;
+}
+
+nav {
+  margin: 10px 0;
+}
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+nav a {
+  background: white;
+  border: 1px solid black;
+  cursor: pointer;
+  display: block;
+  padding: 6px 10px;
+}
+
+main {
+  background: white;
+  border: 1px solid;
+  padding: 10px;
+}
+main > :first-child {
+  margin-top: 0;
+}
+main > :last-child {
+  margin-bottom: 0;
+}
+
+h1 {
+  border-bottom: 1px solid;
+  line-height: 1.25;
+  padding: 0 0 10px;
+}
+
+h2 {
+  border-bottom: 1px solid lightgrey;
+  font-size: 18px;
+  margin: 20px 0 10px;
+  padding: 0 0 5px;
+}
+
+p {
+  margin: 10px 0;
+}
+
+ul.posts {
+  list-style: none;
+  margin: 10px 0;
+  padding: 0;
+}
+ul.posts li + li {
+  margin-top: 10px;
+}
+ul.posts li a {
+  display: block;
+}
+
+footer {
+  margin: 0 0 20px;
+}
+footer nav ul {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+footer small {
+  display: block;
+  margin: 20px 0 0;
+  padding: 0 11px;
+}
+
+@media (max-width: 620px) {
+  footer nav ul {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: black;
+  }
+  nav a {
+    border-color: white;
+  }
+  main, nav a {
+    background: #2d2d2d;
+  }
+}
