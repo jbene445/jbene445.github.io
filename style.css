@@ -72,6 +72,20 @@ ul.posts li a {
   display: block;
 }
 
+ul.notes {
+  list-style: none;
+  margin: 10px 0;
+  padding: 0;
+}
+
+ul.notes li + li {
+  margin-top: 10px;
+}
+
+ul.notes li a {
+  display: block;
+}
+
 footer {
   margin: 0 0 20px;
 }
